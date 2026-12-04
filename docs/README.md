@@ -1,6 +1,8 @@
 # Foundation Models SDK for Python Documentation
 
-This directory contains the Sphinx documentation for the Foundation Models SDK for Python.
+This directory contains the Sphinx documentation for the Foundation Models SDK for Python. 
+
+TEST: Go to [step4](#step4).
 
 ## Building the Documentation
 
@@ -103,7 +105,7 @@ If you encounter build errors:
 1. Check that all required packages are installed
 2. Verify that all `.rst` files have valid syntax
 3. Ensure all cross-references point to existing documents
-4. Check that code examples are properly formatted
+4. <span id="step4">Check that code examples are properly formatted</span>
 
 ### Missing Modules
 
